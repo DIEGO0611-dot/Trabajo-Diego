@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "GorrasDeliveryApp",
+    "slug": "GorrasDeliveryApp",
+    "scheme": "acme",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-router"],
+    "icon": "./img/GorraApp.png",
+    "splash": {
+      "image": "./img/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#f72585"
+    },
+    "android": {
+      "package": "com.tuusuario.gorrasdeliveryapp",
+      "versionCode": 1,
+      "icon": "./img/GorraApp.png"
+    }
+  }
+}
